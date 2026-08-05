@@ -1,0 +1,6 @@
+{
+  "name": "Linh Kiện Điện Tử",
+  "description": "Landing page giới thiệu và bán linh kiện điện tử chính hãng với Arduino, ESP32, Raspberry Pi, cảm biến và module.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
